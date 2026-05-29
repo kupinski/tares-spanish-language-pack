@@ -1,0 +1,74 @@
+{
+  "id": "es",
+  "displayName": "Spanish",
+  "nativeName": "Español",
+  "localeIdentifier": "es",
+  "wordLength": 5,
+  "maxGuesses": 6,
+  "isRightToLeft": false,
+  "supportedScripts": [
+    "Latn"
+  ],
+  "keyboard": {
+    "rows": [
+      "qwertyuiop",
+      "asdfghjkl",
+      "zxcvbnm"
+    ],
+    "popupKeys": {
+      "a": "aá",
+      "e": "eé",
+      "i": "ií",
+      "n": "nñ",
+      "o": "oó",
+      "u": "uúü"
+    },
+    "enterKeyWidth": 1.5,
+    "deleteKeyWidth": 1.5
+  },
+  "commonnessFallback": {
+    "letterScores": {
+      "a": 1.0,
+      "e": 0.61,
+      "o": 0.54,
+      "r": 0.47,
+      "s": 0.43,
+      "i": 0.33,
+      "l": 0.32,
+      "n": 0.3,
+      "c": 0.26,
+      "u": 0.25,
+      "t": 0.25,
+      "d": 0.2,
+      "m": 0.2,
+      "p": 0.18,
+      "b": 0.15,
+      "ó": 0.13,
+      "g": 0.12,
+      "é": 0.11,
+      "f": 0.09,
+      "j": 0.09,
+      "v": 0.09,
+      "h": 0.08,
+      "z": 0.07,
+      "í": 0.07,
+      "ñ": 0.04,
+      "y": 0.03,
+      "á": 0.02,
+      "x": 0.01,
+      "ú": 0.01,
+      "q": 0.01,
+      "k": 0.01,
+      "ü": 0.01,
+      "w": 0.01
+    },
+    "rareLetters": [
+      "k",
+      "q",
+      "w",
+      "x",
+      "ü"
+    ],
+    "unknownLetterScore": 0.2
+  }
+}
